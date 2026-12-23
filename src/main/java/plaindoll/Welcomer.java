@@ -18,3 +18,5 @@ public class Welcomer{
         public String sayHunterReply() {
                 return "Stay strong, brave hunter.";
 }
+}
+}

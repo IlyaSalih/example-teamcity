@@ -37,3 +37,5 @@ public class WelcomerTest {
                 assertThat(welcomer.sayHunterReply(), containsString("hunter"));
 
 }
+}
+}
